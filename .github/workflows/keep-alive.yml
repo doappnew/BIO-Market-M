@@ -9,4 +9,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Appeler /api/health
-        run: curl -fsS --max-time 90 --retry 3 --retry-delay 15 https://biomarket-app.onrender.com/api/health
+        run: curl -fsS --max-time 90 --retry 3 --retry-delay 15 https://biomarket-m4dl.onrender.com/api/health
